@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chrono Drift Privacy Policy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: formal and plain, a well-set policy memo; the answer first.
+   IDEA: the game's title card reduced to a letterhead, then a clean legal sheet.
+   PICTURE: a small clock emblem in the letterhead and one summary panel of the four facts.
+   COLOUR and TYPE: white sheet, near-black ink, the game's cyan as the single accent; Red Hat Display + Red Hat Text.
+   LAYOUT: one 720px column, letterhead band, summary panel, numbered sections, a table for stored items. */
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#0b1020);--ink:light-dark(#141a2b,#e6ebf7);--soft:light-dark(#4b5570,#a9b3cc);
+  --line:light-dark(#dfe3ec,#232b45);--panel:light-dark(#f2f8fa,#111a33);--accent:light-dark(#0a7f99,#4fd6ee);
+  --head:#070b18;--headink:#e8f0ff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.62 "Red Hat Text",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+.top{background:var(--head);color:var(--headink);padding:clamp(28px,5vw,52px) max(5vw,16px)}
+.top .in,.doc{max-width:720px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:14px;font:800 15px/1 "Red Hat Display",sans-serif;letter-spacing:.02em;color:#9fe9f7}
+.brand svg{width:44px;height:44px;flex:none}
+h1{font:800 clamp(32px,6vw,46px)/1.05 "Red Hat Display",sans-serif;margin:22px 0 10px;text-wrap:balance}
+.meta{color:#aab6d3;font-size:15px;margin:0}
+.doc{padding:clamp(28px,4vw,48px) max(5vw,16px) 64px}
+.sum{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:22px 24px;margin:0 0 36px}
+.sum p{margin:0 0 14px;font-size:17.5px;font-weight:600}
+.sum ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 22px}
+.sum li{display:flex;gap:10px;align-items:flex-start;font-size:15.5px}
+.sum li svg{flex:none;width:20px;height:20px;margin-top:2px;color:var(--accent)}
+h2{font:700 21px/1.25 "Red Hat Display",sans-serif;margin:40px 0 10px;text-wrap:balance}
+p,li{max-width:68ch}
+a{color:var(--accent);text-underline-offset:3px}
+table{width:100%;border-collapse:collapse;margin:14px 0 6px;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid var(--line)}
+th{font-weight:600;color:var(--soft);font-size:13.5px}
+td:last-child,th:last-child{padding-right:0;white-space:nowrap}
+.note{color:var(--soft);font-size:14.5px}
+.wrap td:last-child,.wrap th:last-child{white-space:normal}
+.contact{border-top:1px solid var(--line);margin-top:44px;padding-top:22px}
+.mail{font-weight:600;font-size:17px}
+@media(max-width:600px){.sum ul{grid-template-columns:minmax(0,1fr)}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start;white-space:normal}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--soft)}.stack td:empty{display:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="in">
+    <div class="brand">
+      <svg viewBox="0 0 48 48" aria-hidden="true">
+        <circle cx="24" cy="24" r="20" fill="#121c44" stroke="#d99a2b" stroke-width="3"/>
+        <path d="M24 24 L44 14 A20 20 0 0 1 44 30 Z" fill="#070b18"/>
+        <path d="M24 9v4M24 35v4M9 24h4" stroke="#f2c14e" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M24 24V13M24 24l7 6" stroke="#f2c14e" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M14 18l6 4-3 6 7 2" fill="none" stroke="#38e1f5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="24" cy="24" r="2.6" fill="#38e1f5"/>
+      </svg>
+      CHRONO DRIFT
+    </div>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective 7 December 2026 · Applies to the Chrono Drift app for Android (com.parlika.chronodrift)</p>
+  </div>
+</header>
+
+<main class="doc">
+  <section class="sum" aria-label="Summary">
+    <p>Chrono Drift shows ads from Google AdMob. The game itself sends us no personal data; Google’s advertising technology collects some device data to show ads, as explained below.</p>
+    <ul>
+      <li><svg viewBox="0 0 20 20"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>No account, sign-in or registration</li>
+      <li><svg viewBox="0 0 20 20"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Ads by Google AdMob, with your consent where the law requires it</li>
+      <li><svg viewBox="0 0 20 20"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Game progress and settings stay on your device</li>
+      <li><svg viewBox="0 0 20 20"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>The game plays offline; ads need a connection</li>
+    </ul>
+  </section>
+
+  <h2>1. Who we are</h2>
+  <p>Chrono Drift is a single-player action game published on Google Play by AMRAKI (“we”, “us”). This policy explains what information the app handles, who receives it and the choices you have. If you have a question about it, contact us at the address at the end of this page.</p>
+
+  <h2>2. Information we collect</h2>
+  <p>None. We do not run servers for the game, and the app sends us no personal information: no name, email address, contacts, photos, files, usage statistics or crash reports. The only data that leaves your device is the data the advertising software described in section 3 sends to Google.</p>
+
+  <h2>3. Advertising (Google AdMob)</h2>
+  <p>The app is free and funded by ads. It shows a full-screen ad at most once every few minutes at a natural break (when you leave the results screen after a run), and an optional rewarded ad that you can choose to watch to continue a run after a defeat. No ads appear during play.</p>
+  <p>Ads are provided by Google AdMob (Google LLC, and Google Ireland Limited for users in the European Economic Area, the UK and Switzerland). To show ads, measure them, limit how often they appear and prevent fraud, the Google Mobile Ads software in the app collects the following from your device and sends it directly to Google. We do not receive it.</p>
+  <table class="stack wrap">
+    <thead><tr><th>What</th><th>Examples</th><th>Used for</th></tr></thead>
+    <tbody>
+      <tr><td>Device identifiers</td><td>Advertising ID, app set ID</td><td>Ads, measurement, fraud prevention</td></tr>
+      <tr><td>Approximate location</td><td>Estimated from your IP address</td><td>Ads, fraud prevention</td></tr>
+      <tr><td>Ad interactions</td><td>Ads viewed and tapped</td><td>Ads, measurement</td></tr>
+      <tr><td>App and device information</td><td>Device model, Android and app version, crash and performance data</td><td>Ad delivery, diagnostics</td></tr>
+    </tbody>
+  </table>
+  <p>Google uses this information as described in <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a> and in <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>.</p>
+  <p><strong>Your choices.</strong> In the European Economic Area, the UK, Switzerland and other places where the law requires it, the app shows Google’s consent message before ads are requested, and you can change your choice at any time with Settings → Ad Privacy Options in the game. If you do not agree to personalised ads, Google may still show non-personalised ads, which use limited data (for example to cap how often an ad is shown and to prevent fraud). On any Android device you can also reset or delete your advertising ID, or opt out of ad personalisation, in your device’s privacy settings under Ads.</p>
+  <p>Ads in the app are limited to content suitable for teenagers.</p>
+
+  <h2>4. Information kept on your device</h2>
+  <p>To remember your progress, the game saves a small file in the app’s private storage on your device. The game never sends it anywhere, and we cannot see it.</p>
+  <table class="stack">
+    <thead><tr><th>What</th><th>Examples</th><th>Sent anywhere?</th></tr></thead>
+    <tbody>
+      <tr><td>Settings</td><td>Volume levels, screen shake, hints, keyboard bindings</td><td>No</td></tr>
+      <tr><td>Progress</td><td>Codex entries discovered, runs played, victories, best time, tutorial completed</td><td>No</td></tr>
+    </tbody>
+  </table>
+  <p class="note">You can erase this data at any time with Settings → Reset Saved Progress in the game, by clearing the app’s storage in Android settings, or by uninstalling the app. Your ad consent choice is also stored on the device, by Google’s consent software.</p>
+
+  <h2>5. Device backup</h2>
+  <p>If you have turned on Android backup for your Google account, Android may include the app’s saved progress in that backup so it can be restored on a new device. This is a feature of Android operated by Google under <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>; we do not receive or have access to these backups. You can turn backup off in your device settings.</p>
+
+  <h2>6. Third parties</h2>
+  <p>The only third-party software in the app that processes personal data is Google AdMob, described in section 3. The app contains no other advertising, analytics, social or crash-reporting software, and we do not sell, rent or share any data. The game runs inside Android System WebView, a component of your device, and opts out of WebView usage metrics. Google Play, which distributes the app, processes information about your download and purchase history under Google’s own terms and privacy policy.</p>
+
+  <h2>7. Children</h2>
+  <p>Chrono Drift is intended for players aged 13 and over and is not directed at children. We do not knowingly allow the app to be used to collect personal information from children under 13 (or the equivalent minimum age in your country). If you believe a child has used the app, you can reset the advertising ID on their device and contact us with any concern.</p>
+
+  <h2>8. Security</h2>
+  <p>Your saved progress stays in the app’s private storage on your device, which other apps cannot read. Communication between the advertising software and Google is encrypted in transit.</p>
+
+  <h2>9. Your rights</h2>
+  <p>Because we hold no personal data about you, there is nothing for us to access, correct, export or delete on our side. For data processed by Google for advertising, you can use the choices in section 3 and the tools described in Google’s Privacy Policy, and you may have rights under laws such as the GDPR or US state privacy laws, which you can exercise with Google. You may still contact us with any privacy request or question, and we will help where we can.</p>
+
+  <h2>10. Changes to this policy</h2>
+  <p>If the app changes in a way that affects this policy, we will update this page and its effective date before the new version is released.</p>
+
+  <section class="contact">
+    <h2 style="margin-top:0">Contact</h2>
+    <p>AMRAKI<br>Email: <a class="mail" href="mailto:parlikainfo@gmail.com">parlikainfo@gmail.com</a></p>
+  </section>
+</main>
+<script>{const label=()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}};label();const mo=new MutationObserver(label);mo.observe(document.body,{childList:true,subtree:true})}</script>
+</body>
+</html>
